@@ -23,9 +23,9 @@ function enviarConfirmacion() {
       emailjs
         .send("service_7z4jaug", "template_vtyjaje", {
           to_name:
-            "Nombre de invitados: Angélica y Analy- Confirmado para 02 personas",
+            "Nombre de invitados: Sr. Simón y Sra. Zoila - Confirmado para 02 personas",
           from_name: "Invitado Confirmado",
-          message: "Angélica y Analy - Confirmado para 02 personas",
+          message: "Sr. Simón y Sra. Zoila - Confirmado para 02 personas",
         })
         .then(
           function (response) {
